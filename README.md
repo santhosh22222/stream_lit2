@@ -2,6 +2,11 @@
 
 An interactive Streamlit dashboard that visualizes two datasets using 8 different chart types, powered by Plotly.
 
+# screenshots
+<img width="1870" height="920" alt="image" src="https://github.com/user-attachments/assets/55f7a280-a505-41bd-ab5c-ad675ce60abe" />
+<img width="1879" height="905" alt="image" src="https://github.com/user-attachments/assets/0ef08ca1-1c63-47fd-a31f-96455cf73dd3" />
+
+
 ## Datasets
 
 | Dataset | Description |
